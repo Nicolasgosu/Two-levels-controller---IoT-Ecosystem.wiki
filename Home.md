@@ -6,7 +6,15 @@ El presente repositorio nace como trabajo para el curso 4662 Automatización y c
 Adicionalmente se deben mostrar la temperatura actual y las alertas en tiempo real a través de _ThingSpeak_ junto a un histórico de datos.
 # Planificación y recolección de información
 Se hizo el siguiente diagrama de actividades con el fin de estructurar el programa y obtener mayor entendimiento del problema.
+
 ![Diagrama de actividad](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/assets/71670329/074eb8b3-2fe4-4fc5-954c-be13da9f3bcc)
 
 La conexión a _ThingSpeak_ se puede hacer directamente a un microcontrolador en caso de que este tenga la capacidad de conectarse a la red como es el caso del ESP 32, Sin embargo, los microcontroladores Arduino uno de los que se dispone no tienen dicha capacidad por lo que para este caso es necesario conectarlos a un pc con capacidad de conectarse a la red.
 Con esto claro se procede a buscar información sobre cómo realizar la conexión encontrando en la web un [tutorial](http://www.kio4.com/arduino/30C_conectar_arduinos_i2c.htm)por Juan Antonio Villalpando y otro de [Programarfacil](https://programarfacil.com/blog/conectar-dos-arduinos-i2c/) además de la documentación de las librerías [wire.h](https://www.arduino.cc/reference/en/language/functions/communication/wire/) para arduino y [thingspeak](https://thingspeak.readthedocs.io/en/latest/) para Python.
+
+# Implementación
+Con toda la información y planeación necesaria Se procede con el ensamblaje del siguiente prototipo:
+
+![placeholder circuito](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/assets/71670329/a3bfb0f8-ea82-45b3-b288-bda18ad917f4)
+
+en adición se escribe código para el [computador](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/blob/main/Taller.py), el [arduino maestro](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/blob/main/Codigo_maestro.ino) y el [arduino esclavo](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/blob/main/Codigo_esclavo.ino)
