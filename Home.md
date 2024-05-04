@@ -19,6 +19,18 @@ Con toda la información y planeación necesaria Se procede con el ensamblaje de
 
 en adición se escribe código para el [computador](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/blob/main/Taller.py), el [arduino maestro](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/blob/main/Codigo_maestro.ino) y el [arduino esclavo](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/blob/main/Codigo_esclavo.ino)
 
+## PC
+
+El código hecho para PC utiliza la librería serial para recibir datos del maestro y la librería teamspeak para enviar dichos datos a la plataforma _TamSpeak_.
+
+## Maestro
+
+El código del maestro usa la librería whire.h para pedir y recibir datos del esclavo y un if para decidir si prende o no el LED y la librería serial para comunicarse a través del cable serial con el PC.
+
+## Esclavo
+
+El código del esclavo usa whire.h para recibir órdenes del maestro y la librería serial para enviar los datos.
+
 # Prueba de funcionamiento en video
 
 [![Captura de pantalla 2024-05-03 190425](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/assets/71670329/6a8d69f1-da1f-48bb-ad61-486b5ec29895)](https://youtu.be/qg60HalDLMc)
