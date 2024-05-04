@@ -24,4 +24,7 @@ en adición se escribe código para el [computador](https://github.com/Nicolasgo
 [![Captura de pantalla 2024-05-03 190425](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/assets/71670329/6a8d69f1-da1f-48bb-ad61-486b5ec29895)](https://youtu.be/qg60HalDLMc)
 
 # Referencias
-
+1. Arduino. “Wire”. arduino.cc. [En línea]. Disponible: https://docs.arduino.cc/learn/communication/wire/
+1. J. A. Villalpando. “Conectar dos arduinos. bus I2C. pulsadores y LED.” App inventor. Basic4Android. B4A. Estación meteorológica. Elastix. PHP MySQL. [En línea]. Disponible: http://www.kio4.com/arduino/30C_conectar_arduinos_i2c.htm
+1. L. del Valle Hernández. “I2C cómo conectar dos Arduino mediante este protocolo”. Programarfacil Arduino y Home Assistant. [En línea]. Disponible: https://programarfacil.com/blog/conectar-dos-arduinos-i2c/
+1. ThingSpeak. “Python binding for ThingSpeak API — thingspeak 1.0.0 documentation”. Python binding for ThingSpeak API — thingspeak 1.0.0 documentation. [En línea]. Disponible: https://thingspeak.readthedocs.io/en/latest/
