@@ -19,6 +19,6 @@ Con toda la información y planeación necesaria Se procede con el ensamblaje de
 
 en adición se escribe código para el [computador](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/blob/main/Taller.py), el [arduino maestro](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/blob/main/Codigo_maestro.ino) y el [arduino esclavo](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/blob/main/Codigo_esclavo.ino)
 
-# Prueba de funcionamiento
+# Prueba de funcionamiento en video
 
 [![Captura de pantalla 2024-05-03 190425](https://github.com/Nicolasgosu/Two-levels-controller---IoT-Ecosystem/assets/71670329/6a8d69f1-da1f-48bb-ad61-486b5ec29895)](https://youtu.be/qg60HalDLMc)
